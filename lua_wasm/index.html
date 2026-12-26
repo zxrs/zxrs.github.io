@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Lua Wasm</title>
     </head>
     <body>
-        <textarea id="text" rows="10" cols="80">
+        <textarea id="text" rows="10" cols="50" autofocus>
 for i = 1, 5 do
   print(i)
 end
 </textarea>
-        <input id="run" type="button" value="Run" />
+        <br />
+        <input id="run" type="button" value="Run" accesskey="R" />
         <script src="main.js"></script>
         <script src="index.js"></script>
     </body>

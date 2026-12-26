@@ -8,20 +8,14 @@ const run = async (input) => {
 
 const onclick = async () => {
     const text = document.querySelector("#text");
-    if (!text) {
-        return;
-    }
-
-    console.log(text.value);
+    // console.log(text.value);
     const result = await run(text.value);
     alert(result);
+    text.focus();
 };
 
 const onload = () => {
     const run = document.querySelector("#run");
-    if (!run) {
-        return;
-    }
     run.addEventListener("click", onclick);
 };
 
